@@ -8,7 +8,7 @@
 
 | Tarea | Responsables |
 |-------|-------------|
-| Aprendizaje de React | @Fjrg0309, nolocardeno, sdurutr436 |
+| Aprendizaje de React | Fjrg0309, nolocardeno, sdurutr436 |
 | Aprendizaje de TypeScript | Fjrg0309, nolocardeno, sdurutr436 |
 | Aprendizaje de Node.js y Express | Fjrg0309, nolocardeno, sdurutr436 |
 | Aprendizaje de MongoDB y Mongoose | Fjrg0309, nolocardeno, sdurutr436 |
