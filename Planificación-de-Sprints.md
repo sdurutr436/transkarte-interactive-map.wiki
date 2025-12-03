@@ -132,3 +132,28 @@
 
 ---
 
+## Sprint 6
+
+**Fechas:** 5 Dic - 11 Dic
+
+### Objetivos y Entregables
+
+| Tarea | Responsables | Horas |
+|-------|-------------|-------|
+| Documentación general del proyecto | Fjrg0309, nolocardeno, sdurutr436 | 10 |
+| Dockerfile Multi-stage para Frontend (Docker) | Fjrg0309 | 4 |
+| Optimización de Build del Frontend (Docker) | Fjrg0309 | 3 |
+| Optimización de Imágenes Docker (Docker) | Fjrg0309, sdurutr436 | 3 |
+| Implementación de Manejo de Errores | Fjrg0309, sdurutr436 | 3 |
+| Ampliar idiomas disponibles de traducción | nolocardeno | 3 |
+| Implementación de Health Checks (Docker) | Fjrg0309, sdurutr436 | 2 |
+| Implementación de Logging en Backend (Docker) | sdurutr436 | 2 |
+| Testing de Integración Completo | nolocardeno | 2 |
+| Cambio de diseño de modal | nolocardeno | 2 |
+| Corrección final de paleta de colores | nolocardeno | 1 |
+| Añadir y creación de favicon | nolocardeno | 1 |
+| Creación de .env.example | Fjrg0309 | 1 |
+
+**Entregable esperado:** Proyecto listo para producción con Docker optimizado (multi-stage builds, health checks, logging), documentación completa del proyecto, testing de integración, manejo de errores robusto, favicon, paleta de colores corregida, modal rediseñado, idiomas de traducción ampliados.
+
+---
