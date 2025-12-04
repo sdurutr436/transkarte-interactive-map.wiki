@@ -23,7 +23,7 @@
 
 **Entregable esperado:** Entorno de desarrollo configurado con Vite + TypeScript, estructura del proyecto definida, Dockerfiles básicos para backend y frontend, docker-compose.yml funcional con volúmenes persistentes y variables de entorno.
 
-#### **Criterio de priorización:** Dependencias Técnicas Secuenciales
+### **Criterio de priorización:** Dependencias Técnicas Secuenciales
 
 Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-compose → Volúmenes → Variables de entorno
 
@@ -65,7 +65,7 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 **Entregable esperado:** API REST funcional con endpoints de traducción, integración con DeepL y Google Translate, base de datos MongoDB configurada con schemas y caché, componentes React básicos (SearchBar, WorldMap, TranslationModal), documentación de API completa.
 
-#### **Criterio de priorización:** MoSCoW
+### **Criterio de priorización:** MoSCoW
 
 **Must:** MongoDB + Schema + Server.js + API DeepL + Endpoint de traducción  
 **Should:** Google Translate fallback + Detección de idioma + Frontend básico  
@@ -99,7 +99,7 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 **Entregable esperado:** Mapa mundial interactivo con GeoJSON de World Atlas, sistema de zoom con controles e indicador visual, eventos de click en países funcionales, modal de traducción integrado, estilos hover e interacción, diseño responsive, detección estadística de idiomas con Franc, filtrado de territorios no relevantes.
 
-#### **Criterio de priorización:** Valor vs Esfuerzo
+### **Criterio de priorización:** Valor vs Esfuerzo
 
 **Alto valor/Bajo esfuerzo:** App + GeoJSON + Click en países + Modal  
 **Alto valor/Alto esfuerzo:** Zoom + Responsive + Estilos base  
@@ -127,7 +127,7 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 **Entregable esperado:** Modo de juego "Acertar idioma" completamente funcional (backend + frontend + estilos), modo oscuro implementado, estilos visuales mejorados para países, menú hamburguesa rediseñado con función desplegable de modos de juego.
 
-#### **Criterio de priorización:** Feature Completo Primero
+### **Criterio de priorización:** Feature Completo Primero
 
 **Prioridad 1:** Backend + Frontend + Estilos del modo "Acertar idioma"  
 **Prioridad 2:** Estilos visuales países  
@@ -160,7 +160,7 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 **Entregable esperado:** Landing page con selección de modo inicial y guardado en caché, modo multi-idioma funcional, modo de juego "Adivinar banderas" completo (backend + frontend + estilos), modal de información sobre la aplicación, botón de regreso a landing page, correcciones de bloqueo y visualización de países.
 
-#### **Criterio de priorización:** Correcciones → Features → Pulido
+### **Criterio de priorización:** Correcciones → Features → Pulido
 
 **Prioridad 1:** Corrección bloqueo países + visualización  
 **Prioridad 2:** Landing page + Modo multi-idioma + Backend/Frontend "Adivinar banderas"  
@@ -194,7 +194,7 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 **Entregable esperado:** Proyecto listo para producción con Docker optimizado (multi-stage builds, health checks, logging), documentación completa del proyecto, testing de integración, manejo de errores robusto, favicon, paleta de colores corregida, modal rediseñado, idiomas de traducción ampliados.
 
-#### **Criterio de priorización:** Production-Ready (DevOps First)
+### **Criterio de priorización:** Production-Ready (DevOps First)
 
 **Prioridad 1:** Dockerfile multi-stage + Optimizaciones Docker + Health checks + Logging + Manejo de errores  
 **Prioridad 2:** Testing integración + Documentación + .env.example  
