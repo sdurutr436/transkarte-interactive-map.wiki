@@ -23,6 +23,12 @@
 
 **Entregable esperado:** Entorno de desarrollo configurado con Vite + TypeScript, estructura del proyecto definida, Dockerfiles básicos para backend y frontend, docker-compose.yml funcional con volúmenes persistentes y variables de entorno.
 
+**Criterio de priorización: Dependencias Técnicas Secuenciales**
+
+Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-compose → Volúmenes → Variables de entorno
+
+*Razón: Cada capa depende de la anterior. Aprendizaje en paralelo sin bloquear*
+
 ---
 
 ## Sprint 2
@@ -59,6 +65,14 @@
 
 **Entregable esperado:** API REST funcional con endpoints de traducción, integración con DeepL y Google Translate, base de datos MongoDB configurada con schemas y caché, componentes React básicos (SearchBar, WorldMap, TranslationModal), documentación de API completa.
 
+**Criterio de priorización: MoSCoW**
+
+**Must:** MongoDB + Schema + Server.js + API DeepL + Endpoint de traducción  
+**Should:** Google Translate fallback + Detección de idioma + Frontend básico  
+**Could:** Mapeos + Documentación
+
+*Razón: API funcional primero, robustez después, comodidades al final*
+
 ---
 
 ## Sprint 3
@@ -85,6 +99,14 @@
 
 **Entregable esperado:** Mapa mundial interactivo con GeoJSON de World Atlas, sistema de zoom con controles e indicador visual, eventos de click en países funcionales, modal de traducción integrado, estilos hover e interacción, diseño responsive, detección estadística de idiomas con Franc, filtrado de territorios no relevantes.
 
+**Criterio de priorización: Valor vs Esfuerzo**
+
+**Alto valor/Bajo esfuerzo:** App + GeoJSON + Click en países + Modal  
+**Alto valor/Alto esfuerzo:** Zoom + Responsive + Estilos base  
+**Mejoras:** Franc + Hover + Filtros
+
+*Razón: Quick wins primero (mapa interactivo básico), luego navegación y detalles*
+
 ---
 
 ## Sprint 4
@@ -104,6 +126,14 @@
 | Añadir función desplegable de modos a menú de hamburguesa | nolocardeno, sdurutr436 |
 
 **Entregable esperado:** Modo de juego "Acertar idioma" completamente funcional (backend + frontend + estilos), modo oscuro implementado, estilos visuales mejorados para países, menú hamburguesa rediseñado con función desplegable de modos de juego.
+
+**Criterio de priorización: Feature Completo Primero**
+
+**Prioridad 1:** Backend + Frontend + Estilos del modo "Acertar idioma"  
+**Prioridad 2:** Estilos visuales países  
+**Prioridad 3:** Modo oscuro + Menú hamburguesa
+
+*Razón: Funcionalidad end-to-end antes que estética*
 
 ---
 
@@ -130,6 +160,14 @@
 
 **Entregable esperado:** Landing page con selección de modo inicial y guardado en caché, modo multi-idioma funcional, modo de juego "Adivinar banderas" completo (backend + frontend + estilos), modal de información sobre la aplicación, botón de regreso a landing page, correcciones de bloqueo y visualización de países.
 
+**Criterio de priorización: Correcciones → Features → Pulido**
+
+**Prioridad 1:** Corrección bloqueo países + visualización  
+**Prioridad 2:** Landing page + Modo multi-idioma + Backend/Frontend "Adivinar banderas"  
+**Prioridad 3:** Diseños landing + modal info + estilos header
+
+*Razón: Bugs críticos primero, luego features de alto impacto, después UX*
+
 ---
 
 ## Sprint 6
@@ -155,5 +193,13 @@
 | Creación de .env.example | Fjrg0309 |
 
 **Entregable esperado:** Proyecto listo para producción con Docker optimizado (multi-stage builds, health checks, logging), documentación completa del proyecto, testing de integración, manejo de errores robusto, favicon, paleta de colores corregida, modal rediseñado, idiomas de traducción ampliados.
+
+**Criterio de priorización: Production-Ready (DevOps First)**
+
+**Prioridad 1:** Dockerfile multi-stage + Optimizaciones Docker + Health checks + Logging + Manejo de errores  
+**Prioridad 2:** Testing integración + Documentación + .env.example  
+**Prioridad 3:** Ampliar idiomas + Diseño modal + Paleta colores + Favicon
+
+*Razón: Infraestructura y estabilidad antes que detalles visuales*
 
 ---
