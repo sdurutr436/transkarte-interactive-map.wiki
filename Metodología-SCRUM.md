@@ -5,26 +5,12 @@
 
 ---
 
-## 📖 Índice
-
-1. [Introducción](#-introducción)
-2. [¿Por qué SCRUM?](#-por-qué-scrum)
-3. [Implementación de SCRUM](#-implementación-de-scrum)
-4. [Eventos SCRUM](#-eventos-scrum)
-5. [Artefactos SCRUM](#-artefactos-scrum)
-6. [Herramientas utilizadas](#-herramientas-utilizadas)
-7. [Adaptaciones del equipo](#-adaptaciones-del-equipo)
-
----
-
 ## 🎯 Introducción
 
-El proyecto **Transkarte** se desarrolló siguiendo la **metodología ágil SCRUM**, dividiendo el trabajo en **6 sprints de 7 días** cada uno. Esta metodología permitió al equipo adaptarse a cambios, priorizar funcionalidades y entregar valor de forma incremental.
-
-### Datos generales del proyecto
+**Transkarte** se desarrolló siguiendo **metodología ágil SCRUM** en **6 sprints de 7 días** cada uno, permitiendo entregas incrementales, adaptación a cambios y mejora continua.
 
 | Aspecto | Detalle |
-|---------|---------|
+| --- | --- |
 | **Duración total** | 42 días (6 semanas) |
 | **Sprints** | 6 sprints de 7 días |
 | **Tamaño del equipo** | 3 desarrolladores |
@@ -35,22 +21,17 @@ El proyecto **Transkarte** se desarrolló siguiendo la **metodología ágil SCRU
 
 ## 🤔 ¿Por qué SCRUM?
 
-El equipo eligió SCRUM por las siguientes razones:
+**Ventajas clave:**
+- ✅ **Flexibilidad**: Adaptación a nuevos requisitos (modos de juego añadidos en Sprint 4-5)
+- ✅ **Entregas incrementales**: Cada sprint produjo un entregable funcional
+- ✅ **Visibilidad**: Daily Scrums y Sprint Reviews mantuvieron al equipo alineado
+- ✅ **Mejora continua**: Retrospectivas permitieron ajustar procesos
+- ✅ **Aprendizaje**: Ideal para proyecto educativo con tecnologías nuevas (MERN stack)
 
-### ✅ Ventajas identificadas
-
-1. **Flexibilidad ante cambios**: Permitió adaptarse a nuevos requisitos (ej: añadir modos de juego en Sprint 4 y 5)
-2. **Entregas incrementales**: Cada sprint produjo un entregable funcional
-3. **Visibilidad del progreso**: Reuniones diarias y revisiones de sprint mantuvieron al equipo alineado
-4. **Mejora continua**: Las retrospectivas permitieron identificar problemas y ajustar procesos
-5. **Aprendizaje en equipo**: Ideal para un proyecto educativo con tecnologías nuevas (MERN stack)
-
-### 🎯 Adecuación al proyecto
-
-- **Proyecto de duración media** (6 semanas): Ideal para sprints de 1 semana
-- **Equipo pequeño** (3 personas): Comunicación directa sin overhead
-- **Requisitos evolutivos**: Las funcionalidades se definieron progresivamente
-- **Tecnologías nuevas**: SCRUM facilitó el aprendizaje iterativo (Sprint 1 dedicado a formación)
+**Adecuación:**
+- Proyecto de 6 semanas → Sprints de 1 semana (feedback rápido)
+- Equipo pequeño (3 personas) → Comunicación directa
+- Requisitos evolutivos → Funcionalidades definidas progresivamente
 
 ---
 
@@ -71,161 +52,77 @@ Cada sprint siguió esta estructura temporal:
 │ DÍAS 2-6: Desarrollo + Daily Scrums (15 min/día)   │
 │  - Trabajo en tareas del Sprint Backlog             │
 │  - Sincronización diaria                            │
-│  - Resolución de impedimentos                       │
-├─────────────────────────────────────────────────────┤
-│ DÍA 7: Sprint Review + Sprint Retrospective        │
-│  - Review: Demostración del incremento (1-2 h)      │
-│  - Retrospective: Análisis de mejoras (1 h)         │
-└─────────────────────────────────────────────────────┘
-```
+---
 
-### Duración de los sprints
+## 🔄 Implementación de SCRUM
 
-**Sprints de 7 días (1 semana)** fueron elegidos porque:
-- ✅ Suficiente tiempo para completar funcionalidades pequeñas-medianas
-- ✅ Feedback rápido y ajustes frecuentes
-- ✅ Compatible con horarios académicos del equipo
-- ✅ Reduce el riesgo de desviaciones significativas
+### Estructura de Sprints (7 días)
 
+| Fase | Duración | Actividades |
+| --- | --- | --- |
+| **DÍA 1: Sprint Planning** | 2-3 horas | Revisión Product Backlog, selección User Stories, estimación, creación Sprint Backlog |
+| **DÍAS 2-6: Desarrollo** | 15 min/día (Daily) | Trabajo en tareas, sincronización diaria, resolución impedimentos |
+| **DÍA 7: Review + Retrospective** | 2-3 horas | Demostración incremento (1-2h), análisis mejoras (1h) |
+
+**Razones de sprints de 1 semana:**
+- ✅ Tiempo suficiente para funcionalidades pequeñas-medianas
+- ✅ Feedback rápido, ajustes frecuentes
+- ✅ Compatible con horarios académicos
 ---
 
 ## 📅 Eventos SCRUM
 
-### 1. Sprint Planning
+### 1. Sprint Planning (Día 1, 2-3h)
 
-**Frecuencia:** Inicio de cada sprint (Día 1)  
-**Duración:** 2-3 horas  
-**Participantes:** Todo el equipo
+**Actividades:** Revisión Product Backlog → Selección User Stories → Descomposición en tareas → Estimación de horas → Asignación de responsables
 
-#### Actividades realizadas:
-
-1. **Revisión del Product Backlog**: El Product Owner presentaba las prioridades
-2. **Selección de User Stories**: El equipo elegía qué funcionalidades abordar
-3. **Descomposición en tareas**: Cada User Story se dividía en tareas técnicas
-4. **Estimación**: Se estimaban horas por tarea (reflejado en el presupuesto)
-5. **Asignación de responsables**: Distribución según expertise y carga de trabajo
-6. **Definición de criterio de priorización**: Cada sprint usó un criterio diferente (ver [Planificación de Sprints](WIKI_Planificacion_Sprints.md))
-
-#### Criterios de priorización utilizados:
+**Criterios de priorización por sprint:**
 
 | Sprint | Criterio | Justificación |
-|--------|----------|---------------|
-| Sprint 1 | **Dependencias Técnicas Secuenciales** | Configuración base requería orden estricto |
-| Sprint 2 | **MoSCoW** (Must/Should/Could) | Priorizar MVP funcional: API + traducción |
-| Sprint 3 | **Valor vs Esfuerzo** | Quick wins: mapa interactivo básico primero |
-| Sprint 4 | **Feature Completo Primero** | End-to-end del modo juego antes que estética |
-| Sprint 5 | **Correcciones → Features → Pulido** | Bugs críticos primero, luego nuevas features |
-| Sprint 6 | **Production-Ready (DevOps First)** | Infraestructura y estabilidad antes que UI |
+| --- | --- | --- |
+| Sprint 1 | Dependencias Técnicas Secuenciales | Configuración base requería orden estricto |
+| Sprint 2 | MoSCoW (Must/Should/Could) | Priorizar MVP funcional: API + traducción |
+| Sprint 3 | Valor vs Esfuerzo | Quick wins: mapa interactivo básico primero |
+| Sprint 4 | Feature Completo Primero | End-to-end del modo juego antes que estética |
+| Sprint 5 | Correcciones → Features → Pulido | Bugs críticos primero |
+| Sprint 6 | Production-Ready (DevOps First) | Infraestructura antes que UI |
 
 ---
 
-### 2. Daily Scrum (Reunión Diaria)
+### 2. Daily Scrum (Días 2-6, 15 min, 10:00 AM)
 
-**Frecuencia:** Diaria (Días 2-6 del sprint)  
-**Duración:** 15 minutos máximo  
-**Horario:** 10:00 AM (horario fijo)  
-**Formato:** Remoto (Discord) o presencial según disponibilidad
+**Formato:** Discord/presencial | **3 preguntas:** ¿Qué hice ayer? ¿Qué haré hoy? ¿Impedimentos?
 
-#### Estructura de la reunión:
+**Documentación:** Solo impedimentos significativos (ver [Daily Scrums](WIKI_Daily_Scrums.md))
 
-Cada miembro del equipo respondía **3 preguntas**:
-
-1. **¿Qué hice ayer?** → Progreso realizado
-2. **¿Qué haré hoy?** → Compromiso del día
-3. **¿Tengo algún impedimento?** → Bloqueos o problemas
-
-#### Documentación:
-
-Solo se documentaron **impedimentos significativos** que bloqueaban el progreso (ver [Daily Scrums](WIKI_Daily_Scrums.md)).
-
-**Ejemplo de impedimento significativo (Sprint 2):**
-- **Problema:** API de DeepL no respondía (límite de caracteres alcanzado)
-- **Solución:** Implementar Google Translate como fallback
-- **Responsable:** nolocardeno
-- **Tiempo de resolución:** 4 horas
+**Ejemplo impedimento (Sprint 2):** API DeepL sin respuesta → Solución: Google Translate fallback (4h, nolocardeno)
 
 ---
 
-### 3. Sprint Review
+### 3. Sprint Review (Día 7, 1-2h)
 
-**Frecuencia:** Final de cada sprint (Día 7, 1ª parte)  
-**Duración:** 1-2 horas  
-**Participantes:** Todo el equipo + stakeholders (cuando aplicaba)
+**Objetivo:** Demostrar incremento de producto y obtener feedback
 
-#### Objetivo:
+**Actividades:** Demo en vivo → Revisión Sprint Backlog → Actualización Product Backlog → Decisiones
 
-Demostrar el **incremento de producto** completado durante el sprint y obtener feedback.
+**Métricas:** Tareas completadas vs planificadas, horas reales vs estimadas, issues cerrados
 
-#### Actividades realizadas:
-
-1. **Demostración en vivo** del software funcional
-2. **Revisión del Sprint Backlog**: Qué se completó y qué no
-3. **Actualización del Product Backlog**: Ajustar prioridades para el siguiente sprint
-4. **Feedback y decisiones**: Cambios en funcionalidades según aprendizajes
-
-#### Métricas presentadas:
-
-- Tareas completadas vs. planificadas
-- Horas reales vs. estimadas
-- Funcionalidades entregadas
-- Issues cerrados en GitHub
-
-**Documentación:** Ver resumen de cada Sprint Review en [Sprint Reviews](WIKI_Sprint_Reviews.md).
+Ver [Sprint Reviews](WIKI_Sprint_Reviews.md)
 
 ---
 
-### 4. Sprint Retrospective
+### 4. Sprint Retrospective (Día 7, 1h)
 
-**Frecuencia:** Final de cada sprint (Día 7, 2ª parte)  
-**Duración:** 1 hora  
-**Participantes:** Solo el Development Team
+**Objetivo:** Reflexionar sobre el proceso y definir mejoras
 
-#### Objetivo:
+**Formato Start-Stop-Continue:**
+- 🟢 **START:** Nuevas prácticas a adoptar
+- 🔴 **STOP:** Prácticas ineficientes
+- 🟡 **CONTINUE:** Prácticas exitosas
 
-Reflexionar sobre el **proceso de trabajo** y definir **acciones de mejora** para el siguiente sprint.
+**Temas:** Comunicación, herramientas, estimación, distribución tareas, calidad código
 
-#### Formato utilizado (Start-Stop-Continue):
-
-```
-┌─────────────────────────────────────────────────────┐
-│ 🟢 START (Empezar a hacer)                          │
-│  → Nuevas prácticas o herramientas a adoptar        │
-├─────────────────────────────────────────────────────┤
-│ 🔴 STOP (Dejar de hacer)                            │
-│  → Prácticas ineficientes o problemáticas           │
-├─────────────────────────────────────────────────────┤
-│ 🟡 CONTINUE (Seguir haciendo)                       │
-│  → Prácticas exitosas que funcionan bien            │
-└─────────────────────────────────────────────────────┘
-```
-
-#### Temas típicos tratados:
-
-- Comunicación del equipo
-- Herramientas y procesos
-- Estimación de tiempos
-- Distribución de tareas
-- Calidad del código
-- Documentación
-
-**Documentación:** Ver retrospectivas completas en [Sprint Retrospectives](WIKI_Sprint_Retrospectives.md).
-
----
-
-## 📦 Artefactos SCRUM
-
-### 1. Product Backlog
-
-**Responsable:** Product Owner (rol rotativo)
-
-Lista priorizada de todas las funcionalidades, mejoras y correcciones del producto.
-
-#### Gestión del Product Backlog:
-
-- **Herramienta:** GitHub Issues + GitHub Projects
-- **Formato:** Issues etiquetados por tipo (feature, bug, enhancement, documentation)
-- **Priorización:** Ordenado según valor de negocio y dependencias técnicas
-- **Refinamiento:** Continuo durante todo el proyecto
+Ver [Sprint Retrospectives](WIKI_Sprint_Retrospectives.md)
 
 #### Ejemplo de estructura de Issue:
 
@@ -294,88 +191,39 @@ Una funcionalidad se consideraba **completada** cuando cumplía:
 Ver tabla completa en [Planificación de Sprints](WIKI_Planificacion_Sprints.md).
 
 ---
+---
 
-## 🛠️ Herramientas Utilizadas
+## 📦 Artefactos SCRUM
 
-### Gestión de Proyecto
+### 1. Product Backlog (Responsable: Product Owner)
 
-| Herramienta | Uso | Responsable |
-|-------------|-----|-------------|
-| **GitHub Issues** | Product Backlog (listado de tareas) | Product Owner |
-| **GitHub Projects** | Sprint Backlog (tablero Kanban) | Scrum Master |
-| **GitHub Milestones** | Agrupación de issues por sprint | Scrum Master |
-| **GitHub Pull Requests** | Code reviews y control de calidad | Development Team |
+Lista priorizada de funcionalidades, mejoras y correcciones.
 
-### Comunicación
-
-| Herramienta | Uso | Frecuencia |
-|-------------|-----|------------|
-| **Discord** | Daily Scrums y comunicación asíncrona | Diaria |
-| **Google Meet** | Sprint Planning, Review, Retrospective | Semanal (inicio/fin sprint) |
-| **WhatsApp** | Coordinación rápida y urgencias | Según necesidad |
-
-### Desarrollo
-
-| Herramienta | Uso |
-|-------------|-----|
-| **Git + GitHub** | Control de versiones y colaboración |
-| **VS Code + Live Share** | Pair programming y debugging colaborativo |
-| **Docker** | Entornos de desarrollo consistentes |
-| **Postman** | Testing de API REST |
-| **Chrome DevTools** | Debugging frontend |
+**Gestión:** GitHub Issues + GitHub Projects | **Formato:** Issues etiquetados (feature, bug, enhancement, documentation) | **Refinamiento:** Continuo
 
 ---
 
-## 🔧 Adaptaciones del Equipo
+### 2. Sprint Backlog (Responsable: Development Team)
 
-### Desviaciones respecto a SCRUM puro
+Subconjunto del Product Backlog para el sprint actual con tareas detalladas (2-8h).
 
-El equipo realizó las siguientes **adaptaciones** de SCRUM para ajustarse al contexto educativo:
-
-#### 1. Roles rotativos
-
-**En SCRUM tradicional:** Los roles (Product Owner, Scrum Master) son fijos durante todo el proyecto.
-
-**Nuestra adaptación:** Los roles rotaban cada sprint para que todos experimentaran diferentes responsabilidades.
-
-**Justificación:** Proyecto educativo donde el aprendizaje de gestión es tan importante como el desarrollo técnico.
-
-**Tabla de rotación:** Ver [Roles del Equipo](WIKI_Roles_Equipo.md).
+**Tablero Kanban:** TODO → IN PROGRESS → REVIEW → DONE | **Herramienta:** GitHub Projects
 
 ---
 
-#### 2. Equipo pequeño (3 personas)
+### 3. Incremento de Producto
 
-**En SCRUM tradicional:** Equipos de 5-9 personas.
+**Definición de "Done":**
 
-**Nuestra realidad:** Solo 3 desarrolladores.
+✅ Código funcional  
+✅ Integrado en `main` (Pull Request)  
+✅ Testeado manualmente  
+✅ Sin errores críticos  
+✅ Responsive (móvil/tablet/escritorio)  
+✅ Documentado  
+✅ Code review (mínimo 1 compañero)
 
-**Adaptaciones necesarias:**
-- Todos los miembros participaban en todas las ceremonias
-- No había roles exclusivos (todos desarrollaban)
-- El Scrum Master también desarrollaba (no solo facilitaba)
-- Las reuniones eran más cortas y directas
-
----
-
-#### 3. Sin Product Owner externo
-
-**En SCRUM tradicional:** El Product Owner representa a los stakeholders y define el producto.
-
-**Nuestra adaptación:** Rol rotativo dentro del equipo, basándose en requisitos académicos y visión consensuada.
-
-**Cómo funcionó:**
-- Decisiones de producto se tomaban democráticamente
-- El Product Owner del sprint organizaba prioridades, pero con input del equipo completo
-- No había conflictos entre "negocio" y "desarrollo" (mismo equipo)
-
----
-
-#### 4. Daily Scrums asíncronos (ocasionalmente)
-
-**En SCRUM tradicional:** Reunión diaria presencial/sincrónica obligatoria.
-
-**Nuestra adaptación:** Cuando los horarios académicos lo impedían, se usaban Daily Scrums asíncronos en Discord.
+Ver incrementos por sprint en [Planificación de Sprints](WIKI_Planificacion_Sprints.md)ily Scrums asíncronos en Discord.
 
 **Formato asíncrono:**
 ```
@@ -409,36 +257,24 @@ Cada miembro publicaba en Discord (antes de las 12:00):
 
 **Justificación:**
 - Prioridad en funcionalidades sobre infraestructura de testing
-- Aprendizaje del stack más importante que DevOps avanzado
-- Testing automatizado se introdujo progresivamente (Sprint 6)
-
 ---
 
-## 📊 Métricas de Éxito de la Metodología
+## 🛠️ Herramientas Utilizadas
 
-### Precisión en estimaciones
-
-| Métrica | Valor |
-|---------|-------|
-| **Horas estimadas totales** | 239 h |
-| **Horas reales totales** | 256,35 h |
-| **Desviación** | +7,3% |
-| **Conclusión** | ✅ Estimaciones muy precisas (< 10%) |
-
-### Velocidad del equipo por sprint
-
-| Sprint | Horas Planificadas | Horas Reales | Eficiencia |
-|--------|-------------------|--------------|------------|
-| Sprint 1 | 58 h | 60,21 h | 96,3% |
-| Sprint 2 | 66 h | 71,02 h | 92,9% |
-| Sprint 3 | 53 h | 56,03 h | 94,6% |
-| Sprint 4 | 9 h | 9,94 h | 90,5% |
-| Sprint 5 | 16 h | 17,90 h | 89,4% |
-| Sprint 6 | 37 h | 41,25 h | 89,7% |
-
-**Observación:** La eficiencia mejoró en sprints centrales (2-3) al ganar experiencia con el stack.
-
----
+| Categoría | Herramienta | Uso |
+| --- | --- | --- |
+| **Gestión** | GitHub Issues | Product Backlog |
+| | GitHub Projects | Sprint Backlog (Kanban) |
+| | GitHub Milestones | Agrupación por sprint |
+| | GitHub Pull Requests | Code reviews |
+| **Comunicación** | Discord | Daily Scrums (diario) |
+| | Google Meet | Planning/Review/Retrospective (semanal) |
+| | WhatsApp | Coordinación urgente |
+| **Desarrollo** | Git + GitHub | Control de versiones |
+| | VS Code + Live Share | Pair programming |
+| | Docker | Entornos consistentes |
+| | Postman | Testing API REST |
+| | Chrome DevTools | Debugging frontend |
 
 ## 🎯 Lecciones Aprendidas sobre SCRUM
 
@@ -452,33 +288,52 @@ Cada miembro publicaba en Discord (antes de las 12:00):
 
 ### ❌ Qué mejoraríamos
 
-1. **Testing automatizado desde Sprint 1**: Evitaría acumular testing en Sprint 6
-2. **Refinamiento del backlog más frecuente**: Algunas tareas se descomponían tarde
-3. **Definition of Done más estricta**: En sprints iniciales faltó rigor en code reviews
-4. **Documentación continua**: Se acumuló documentación en Sprint 6 (debió ser incremental)
-5. **Estimación de tareas de DevOps**: Subestimadas consistentemente (+20%)
+---
+
+## 🔧 Adaptaciones del Equipo
+
+Ajustes realizados para contexto educativo:
+
+| Adaptación | SCRUM Tradicional | Nuestra Implementación | Justificación |
+| --- | --- | --- | --- |
+| **Roles** | Fijos todo el proyecto | Rotativos cada sprint | Aprendizaje de gestión (ver [Roles del Equipo](WIKI_Roles_Equipo.md)) |
+| **Tamaño equipo** | 5-9 personas | 3 desarrolladores | Todos participan en ceremonias, reuniones más cortas |
+| **Product Owner** | Externo (stakeholders) | Rotativo interno | Decisiones democráticas, sin conflicto negocio-desarrollo |
+| **Daily Scrums** | Presencial/síncrono | Asíncrono en Discord (ocasional) | Formato: ✅ Ayer / 🔨 Hoy / ⚠️ Impedimentos |
+| **Duración sprints** | 2-4 semanas | 1 semana | Feedback rápido, compatible con horarios académicos |
+| **Testing** | Automatizado (CI/CD) | Manual + automatización parcial (S6) | Prioridad en funcionalidades sobre infraestructura |---
+
+## 📊 Métricas de Éxito
+
+**Precisión en estimaciones:** 239h estimadas vs 256,35h reales = **+7,3% desviación** ✅ (excelente < 10%)
+
+**Velocidad del equipo:**
+
+| Sprint | Horas Plan. | Horas Reales | Eficiencia |
+| --- | --- | --- | --- |
+| Sprint 1 | 58 h | 60,21 h | 96,3% |
+| Sprint 2 | 66 h | 71,02 h | 92,9% |
+| Sprint 3 | 53 h | 56,03 h | 94,6% |
+| Sprint 4 | 9 h | 9,94 h | 90,5% |
+| Sprint 5 | 16 h | 17,90 h | 89,4% |
+| Sprint 6 | 37 h | 41,25 h | 89,7% |
+
+**Observación:** Mejor eficiencia en sprints 2-3 (experiencia con el stack)
 
 ---
 
-## 📚 Referencias y Recursos
+## 🎯 Lecciones Aprendidas
 
-### Documentación SCRUM oficial
-- [Scrum Guide](https://scrumguides.org/) (versión 2020)
-- [Manifesto Ágil](https://agilemanifesto.org/)
+**✅ Qué funcionó bien:**
+1. Rotación de roles (aprendizaje gestión + desarrollo)
+2. Sprints cortos (feedback rápido)
+3. Daily Scrums (detección temprana impedimentos)
+4. Retrospectivas (mejora continua)
+5. GitHub Projects (transparencia)
 
-### Herramientas recomendadas
-- [GitHub Projects](https://docs.github.com/es/issues/planning-and-tracking-with-projects)
-- [Trello](https://trello.com/) (alternativa visual)
-- [Jira](https://www.atlassian.com/software/jira) (para proyectos más grandes)
-
----
-
-## 🔗 Navegación
-
-- [← Volver a Home](WIKI_HOME.md)
-- [→ Ver Roles del Equipo](WIKI_Roles_Equipo.md)
-- [→ Ver Planificación de Sprints](WIKI_Planificacion_Sprints.md)
-
----
-
-*Documentado por el equipo de Transkarte - Diciembre 2025*
+**❌ Qué mejoraríamos:**
+1. Testing automatizado desde Sprint 1
+2. Refinamiento backlog más frecuente
+3. Definition of Done más estricta
+4. Documentación incremental (no acumular en S6)
+5. Mejor estimación tareas DevOps (+20% buffer)
