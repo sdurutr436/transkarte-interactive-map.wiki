@@ -53,9 +53,9 @@ Esta Wiki está organizada en las siguientes secciones para facilitar el acceso 
 #### 4. **[Actas de Reuniones](Actas-de-Reuniones)**
 Dividida en tres subsecciones:
 
-- **[Daily Scrums](Daily-Scrums)**: Impedimentos significativos y bloqueos críticos
-- **[Sprint Reviews](Sprint-Reviews)**: Resumen de funcionalidades completadas en cada sprint
-- **[Sprint Retrospectives](Sprint-Retrospectives)**: Análisis de "Qué funcionó bien" y "Qué mejorar"
+- **Daily Scrums**: Impedimentos significativos y bloqueos críticos
+- **Sprint Reviews**: Resumen de funcionalidades completadas en cada sprint
+- **Sprint Retrospectives**: Análisis de "Qué funcionó bien" y "Qué mejorar"
 
 #### 5. **[Gestión de Recursos y Tiempos](Gestión-de-Recursos-y-Tiempos)**
 - Asignación de tareas mediante GitHub Projects
@@ -74,7 +74,6 @@ Además de la documentación de gestión, el proyecto cuenta con:
 | Documento | Descripción | Ubicación |
 |-----------|-------------|-----------|
 | **README.md** | Documentación principal con instrucciones de instalación y uso | `/README.md` |
-| **README_CONFIG.md** | Guía de configuración avanzada | `/README_CONFIG.md` |
 | **Viabilidad Técnica** | Análisis de tecnologías y arquitectura | `/docs/viabilidad-tecnica.md` |
 
 ### 📄 Documentos de Negocio
