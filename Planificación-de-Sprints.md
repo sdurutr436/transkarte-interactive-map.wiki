@@ -29,21 +29,6 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 *Razón: Cada capa depende de la anterior. Aprendizaje en paralelo sin bloquear*
 
-### **Función y herramienta por sprint y colaborador**
-
-**Fjrg0309 - Arquitecto de Proyecto**
-**Función:** Estructura base y persistencia  
-**Herramientas:** Git, Docker, Terminal
-
-**nolocardeno - DevOps Engineer**
-**Función:** Containerización y orquestación  
-**Herramientas:** Docker, Docker Compose, YAML
-
-**sdurutr436 - Frontend Lead + Backend Setup**
-**Función:** Configuración entorno de desarrollo  
-**Herramientas:** Vite, TypeScript, Node.js, VSCode
-
-
 ---
 
 ## Sprint 2
@@ -88,20 +73,6 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 *Razón: API funcional primero, robustez después, comodidades al final*
 
-### **Función y herramienta por sprint y colaborador**
-
-**Fjrg0309 - Frontend Developer**
-**Función:** Componentes React básicos  
-**Herramientas:** React, TypeScript, Chrome DevTools
-
-**nolocardeno - Backend API Developer**
-**Función:** Integración APIs externas y traducción  
-**Herramientas:** Express, MongoDB, DeepL API, Google Translate, Postman
-
-**sdurutr436 - Backend + Infrastructure Developer**
-**Función:** Server setup y detección de idiomas  
-**Herramientas:** Express, MongoDB, Franc, dotenv, Postman
-
 ---
 
 ## Sprint 3
@@ -136,20 +107,6 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 *Razón: Quick wins primero (mapa interactivo básico), luego navegación y detalles*
 
-### **Función y herramienta por sprint y colaborador**
-
-**Fjrg0309 - Frontend Developer (Componentes complejos)**
-**Función:** Integración de mapa y componentes principales  
-**Herramientas:** React, D3.js/react-simple-maps, GeoJSON
-
-**nolocardeno - Backend Optimization + Frontend Support**
-**Función:** Caché y optimización de rendimiento  
-**Herramientas:** MongoDB, Franc, CSS/SCSS
-
-**sdurutr436 - UI/UX Developer**
-**Función:** Interactividad y diseño responsive  
-**Herramientas:** React, CSS3/SCSS, Chrome DevTools, Figma
-
 ---
 
 ## Sprint 4
@@ -177,20 +134,6 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 **Prioridad 3:** Modo oscuro + Menú hamburguesa
 
 *Razón: Funcionalidad end-to-end antes que estética*
-
-### **Función y herramienta por sprint y colaborador**
-
-**Fjrg0309 - UI/UX Designer + Developer**
-**Función:** Diseño visual y modos de visualización  
-**Herramientas:** CSS3/SCSS, CSS Variables, Figma
-
-**nolocardeno - Full Stack Developer (Game Mode)**
-**Función:** Implementación modo juego + mejoras UI  
-**Herramientas:** Express, React, MongoDB, CSS/SCSS
-
-**sdurutr436 - Backend Developer (Game Logic)**
-**Función:** Lógica del juego "Acertar idioma"  
-**Herramientas:** Express, MongoDB, Postman
 
 ---
 
@@ -225,20 +168,6 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 *Razón: Bugs críticos primero, luego features de alto impacto, después UX*
 
-### **Función y herramienta por sprint y colaborador**
-
-**Fjrg0309 - Product Developer**
-**Función:** Landing page y navegación de la app  
-**Herramientas:** React, LocalStorage, React Router, CSS/SCSS
-
-**nolocardeno - Backend Specialist + Full Stack**
-**Función:** Correcciones críticas y nuevo modo juego  
-**Herramientas:** Express, React, MongoDB, CSS/SCSS, Postman
-
-**sdurutr436 - UI/UX Designer**
-**Función:** Diseño y estilos de nuevas features  
-**Herramientas:** CSS3/SCSS, Figma, Chrome DevTools
-
 ---
 
 ## Sprint 6
@@ -272,19 +201,5 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 **Prioridad 3:** Ampliar idiomas + Diseño modal + Paleta colores + Favicon
 
 *Razón: Infraestructura y estabilidad antes que detalles visuales*
-
-### **Función y herramienta por sprint y colaborador**
-
-**Fjrg0309 - DevOps Engineer**
-**Función:** Optimización Docker y deployment  
-**Herramientas:** Docker multi-stage, Docker Compose, Nginx, Terminal
-
-**nolocardeno - QA Tester + Product Owner**
-**Función:** Testing, internacionalización y pulido final  
-**Herramientas:** Jest/Vitest, Postman, DeepL, CSS/SCSS
-
-**sdurutr436 - DevOps + Backend Developer**
-**Función:** Logging, monitoreo y manejo de errores  
-**Herramientas:** Winston/Morgan, Docker, Express, Markdown
 
 ---
