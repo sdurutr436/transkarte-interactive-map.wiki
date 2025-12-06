@@ -119,21 +119,6 @@ DevOps:
 └── Git/GitHub (Control de versiones)
 ```
 
-### Métricas del Proyecto
-
-| Métrica | Valor |
-|---------|-------|
-| **Duración total** | 42 días (6 sprints de 7 días) |
-| **Horas estimadas** | 239 horas |
-| **Horas reales** | 256,35 horas |
-| **Desviación** | +7,3% (excelente precisión) |
-| **Líneas de código** | ~8.000 LOC (aprox.) |
-| **Issues completados** | 50+ issues |
-| **Commits** | 200+ commits |
-| **Países soportados** | 195 países con traducción |
-
----
-
 ## 🎯 Objetivos SMART Alcanzados
 
 | Objetivo | Estado | Descripción |
@@ -199,25 +184,6 @@ DevOps:
 
 ---
 
-## 🔗 Enlaces Rápidos
-
-### Repositorio y Código
-- 🔗 [Repositorio GitHub](https://github.com/sdurutr436/ProyectoIntermodular-MapaInteractivo)
-- 🔗 [GitHub Projects (Gestión de tareas)](https://github.com/users/sdurutr436/projects/X)
-- 🔗 [Issues completados](https://github.com/sdurutr436/ProyectoIntermodular-MapaInteractivo/issues?q=is%3Aissue+is%3Aclosed)
-
-### Despliegue
-- 🌐 [Aplicación en producción (Railway)](https://transkarte.up.railway.app) *(si aplica)*
-- 🐳 [Docker Hub](https://hub.docker.com/r/sdurutr436/transkarte) *(si aplica)*
-
-### Comunicación del Equipo
-- 💬 Discord: Canal privado del equipo
-- 📧 Contacto: *(correos del equipo si son públicos)*
-
----
-
-## 📞 Información de Contacto
-
 ### Equipo de Desarrollo
 
 | Miembro | GitHub | Rol Principal |
@@ -228,61 +194,9 @@ DevOps:
 
 ---
 
-## 📝 Cómo Contribuir a la Wiki
-
-Esta Wiki es un documento vivo que se actualiza a medida que el proyecto evoluciona. Si deseas contribuir:
-
-1. **Edita directamente**: Usa el botón "Edit" en cada página de la Wiki
-2. **Sugiere cambios**: Abre un Issue en el repositorio con etiqueta `documentation`
-3. **Mantén el formato**: Sigue la estructura y estilo Markdown establecido
-4. **Revisa antes de guardar**: Verifica que los enlaces funcionen correctamente
-
----
-
-## 🔄 Historial de Actualizaciones
-
-| Fecha | Versión | Cambios |
-|-------|---------|---------|
-| 06 Dic 2025 | 1.0 | Creación inicial de la Wiki Home con estructura completa |
-| *(futuras)* | 1.1+ | Actualizaciones tras el despliegue y feedback de usuarios |
-
----
-
-## ❓ Preguntas Frecuentes (FAQ)
-
-**¿Cómo instalo el proyecto localmente?**  
-→ Consulta el [README.md principal](../README.md) con instrucciones de Docker
-
-**¿Cómo se organizaron las tareas?**  
-→ Ve a [Gestión de Recursos y Tiempos](Gestión-de-Recursos-y-Tiempos)
-
-**¿Quién fue el Scrum Master en cada sprint?**  
-→ Consulta la tabla en [Roles del Equipo](Roles-del-Equipo)
-
-**¿Cuánto costó desarrollar el proyecto?**  
-→ Revisa el [Presupuesto completo](../docs/presupuesto.md): 8.373,95 €
-
-**¿Es viable comercialmente?**  
-→ Sí, consulta los escenarios de ROI en [Presupuesto - Retorno de Inversión](../docs/presupuesto.md#-retorno-de-inversión-roi)
-
----
-
-## 🎉 Agradecimientos
-
-Este proyecto ha sido posible gracias a:
-
-- **Nuestro equipo**: Por el compromiso y esfuerzo durante 6 sprints intensivos
-- **Tecnologías open source**: React, Node.js, MongoDB, Docker y toda la comunidad MERN
-- **APIs de traducción**: DeepL y Google Translate por facilitar la funcionalidad principal
-- **Comunidad educativa**: Por inspirarnos a crear una herramienta de aprendizaje visual
-
----
-
 <div align="center">
 
 **🌍 Transkarte - Explora el mundo a través de los idiomas 🌍**
-
-*Desarrollado con ❤️ por el equipo de Transkarte*
 
 [⬆️ Volver arriba](#-wiki-de-transkarte---home)
 
