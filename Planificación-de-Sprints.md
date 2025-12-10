@@ -176,8 +176,8 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 ### Objetivos y Entregables
 
-| Tarea | Responsables | Estado |
-|-------|-------------|---------|
+| Tarea | Responsables |
+|-------|-------------|
 | Documentación general del proyecto | Fjrg0309, nolocardeno, sdurutr436 |
 | Optimización de Imágenes Docker | Fjrg0309, sdurutr436 |
 | Implementación de Health Checks y Logging en Docker | Fjrg0309, sdurutr436 |
