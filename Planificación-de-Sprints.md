@@ -176,29 +176,29 @@ Orden: Estructura del proyecto → Vite/TypeScript → Dockerfiles → docker-co
 
 ### Objetivos y Entregables
 
-| Tarea | Responsables |
-|-------|-------------|
+| Tarea | Responsables | Estado |
+|-------|-------------|---------|
 | Documentación general del proyecto | Fjrg0309, nolocardeno, sdurutr436 |
-| Dockerfile Multi-stage para Frontend (Docker) | Fjrg0309 |
-| Optimización de Build del Frontend (Docker) | Fjrg0309 |
-| Optimización de Imágenes Docker (Docker) | Fjrg0309, sdurutr436 |
+| Optimización de Imágenes Docker | Fjrg0309, sdurutr436 |
+| Implementación de Health Checks y Logging en Docker | Fjrg0309, sdurutr436 |
 | Implementación de Manejo de Errores | Fjrg0309, sdurutr436 |
-| Ampliar idiomas disponibles de traducción | nolocardeno |
-| Implementación de Health Checks (Docker) | Fjrg0309, sdurutr436 |
-| Implementación de Logging en Backend (Docker) | sdurutr436 |
-| Testing de Integración Completo | nolocardeno |
-| Cambio de diseño de modal | nolocardeno |
-| Corrección final de paleta de colores | nolocardeno |
-| Añadir y creación de favicon | nolocardeno |
 | Creación de .env.example | Fjrg0309 |
+| Testing de Integración Completo | nolocardeno |
+| Ampliar idiomas disponibles de traducción | nolocardeno |
+| Añadir y creación de favicon | nolocardeno |
+| Corrección final de paleta de colores | nolocardeno |
+| Cambio de diseño de modal | nolocardeno |
 
-**Entregable esperado:** Proyecto listo para producción con Docker optimizado (multi-stage builds, health checks, logging), documentación completa del proyecto, testing de integración, manejo de errores robusto, favicon, paleta de colores corregida, modal rediseñado, idiomas de traducción ampliados.
+
+**Entregable esperado:** Proyecto listo para producción con Docker optimizado (imágenes reducidas, health checks, logging), documentación completa del proyecto, testing de integración, manejo de errores robusto, favicon añadido, idiomas de traducción ampliados, archivo .env.example para configuración.
 
 ### **Criterio de priorización:** Production-Ready (DevOps First)
 
-**Prioridad 1:** Dockerfile multi-stage + Optimizaciones Docker + Health checks + Logging + Manejo de errores  
+**Prioridad 1:** Optimización de imágenes Docker + Health checks + Logging + Manejo de errores  
 **Prioridad 2:** Testing integración + Documentación + .env.example  
-**Prioridad 3:** Ampliar idiomas + Diseño modal + Paleta colores + Favicon
+**Prioridad 3:** Ampliar idiomas + Favicon
+
+*(Nota: Corrección de paleta y rediseño de modal fueron descartados durante el sprint)*
 
 *Razón: Infraestructura y estabilidad antes que detalles visuales*
 
