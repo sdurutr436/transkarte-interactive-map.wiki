@@ -263,8 +263,3 @@ Conclusión: Estimaciones muy precisas (< 10% se considera excelente)
 | Sprint 6 | 28 h | 25 h | 112,0% |
 
 **Observación:** Sprint 6 superó las estimaciones (112% eficiencia) al completar tareas más rápido de lo previsto gracias a la experiencia acumulada
-
-**6. Testing manual**
-- SCRUM tradicional: Testing automatizado (CI/CD) desde el inicio
-- Nuestra implementación: Testing manual + automatización parcial en Sprint 6
-- Justificación: Prioridad en funcionalidades sobre infraestructura de testing
